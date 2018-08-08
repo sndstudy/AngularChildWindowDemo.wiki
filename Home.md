@@ -8,3 +8,7 @@ Welcome to the AngularChildWindowDemo wiki!
 - https://hakuhin.jp/js/dom_parser.html#DOM_NODE_TO_HTML_STRING
 - https://www.aipacommander.com/entry/2016/11/21/220923
 - https://qiita.com/alclimb/items/1c740a432c10b6dc700a
+
+AdminLTE
+
+- https://adminlte.io/docs/2.4/installation
