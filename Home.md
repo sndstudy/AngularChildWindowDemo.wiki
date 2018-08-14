@@ -18,3 +18,4 @@ AdminLTE
 - https://developer.mozilla.org/ja/docs/Web/API/window.opener
 - https://developer.mozilla.org/ja/docs/Web/API/Window/postMessage
 - https://stackoverflow.com/questions/12641146/problems-with-window-postmessage-on-chrome
+- https://teratail.com/questions/8050
