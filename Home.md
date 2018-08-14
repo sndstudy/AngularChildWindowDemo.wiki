@@ -12,3 +12,9 @@ Welcome to the AngularChildWindowDemo wiki!
 AdminLTE
 
 - https://adminlte.io/docs/2.4/installation
+
+子画面系
+
+- https://developer.mozilla.org/ja/docs/Web/API/window.opener
+- https://developer.mozilla.org/ja/docs/Web/API/Window/postMessage
+- https://stackoverflow.com/questions/12641146/problems-with-window-postmessage-on-chrome
