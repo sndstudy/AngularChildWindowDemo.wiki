@@ -23,3 +23,4 @@ AdminLTE
 スライド系
 
 - http://blog.webcreativepark.net/2017/05/19-064403.html
+- https://angular.jp/guide/animations
