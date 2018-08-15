@@ -19,3 +19,7 @@ AdminLTE
 - https://developer.mozilla.org/ja/docs/Web/API/Window/postMessage
 - https://stackoverflow.com/questions/12641146/problems-with-window-postmessage-on-chrome
 - https://teratail.com/questions/8050
+
+スライド系
+
+- http://blog.webcreativepark.net/2017/05/19-064403.html
