@@ -24,3 +24,4 @@ AdminLTE
 
 - http://blog.webcreativepark.net/2017/05/19-064403.html
 - https://angular.jp/guide/animations
+- http://www.javable.jp/blog/77.html
